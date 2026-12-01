@@ -1,0 +1,7 @@
+name: ACL Anthology
+url: https://aclanthology.org/
+description: 计算语言学协会的论文开放获取库，收录 ACL、EMNLP 等会议的论文全文与题录。
+tags:
+  - 计算语言学
+  - 会议论文
+  - 全文

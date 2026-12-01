@@ -5,40 +5,569 @@
       "id": "learning",
       "name": "学习资源",
       "description": "课程、教程与研究方法学习资料。",
-      "count": 0
+      "count": 13
     },
     {
       "id": "tools",
       "name": "研究工具",
       "description": "提升检索、阅读、整理与写作效率的工具。",
-      "count": 1
+      "count": 27
     },
     {
       "id": "skills",
       "name": "研究类 skill",
       "description": "可复用的研究技能与工作流。",
-      "count": 4
+      "count": 8
     },
     {
       "id": "mcp",
       "name": "研究类 MCP 服务",
       "description": "面向研究场景的 MCP 服务与连接入口。",
-      "count": 1
+      "count": 8
     },
     {
       "id": "journals",
       "name": "期刊与会议",
       "description": "期刊、会议与投稿相关官方网站。",
-      "count": 1
+      "count": 11
     },
     {
       "id": "institutions",
       "name": "高校与研究机构",
       "description": "高校、研究机构与学术服务平台。",
-      "count": 0
+      "count": 9
     }
   ],
   "resources": [
+    {
+      "id": "aclanthology",
+      "category": "journals",
+      "name": "ACL Anthology",
+      "url": "https://aclanthology.org/",
+      "description": "计算语言学协会的论文开放获取库，收录 ACL、EMNLP 等会议的论文全文与题录。",
+      "tags": [
+        "计算语言学",
+        "会议论文",
+        "全文"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "anthropics-skills",
+      "category": "skills",
+      "name": "Anthropic Skills 示例库",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Anthropic 官方的 Agent Skills 公开仓库，包含 docx、pdf、pptx、xlsx 等文档处理技能与编写规范，可作为自定义技能的参考。",
+      "tags": [
+        "Agent Skill",
+        "文档处理",
+        "示例"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "base-search",
+      "category": "tools",
+      "name": "BASE",
+      "url": "https://www.base-search.net/",
+      "description": "比勒费尔德大学运营的学术搜索引擎，聚合开放获取仓储与期刊中的文献题录，多数条目可链接到全文。",
+      "tags": [
+        "开放获取",
+        "文献检索"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "connected-papers",
+      "category": "tools",
+      "name": "Connected Papers",
+      "url": "https://www.connectedpapers.com/",
+      "description": "输入一篇论文即可生成相关文献的关系图，用于快速判断领域脉络与寻找综述入口。",
+      "tags": [
+        "文献发现",
+        "引用图谱"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "coursera",
+      "category": "learning",
+      "name": "Coursera",
+      "url": "https://www.coursera.org/",
+      "description": "国际在线课程平台，提供高校与机构开设的研究方法、统计、数据分析与学术写作课程；旁听免费，证书与作业评分需付费。",
+      "tags": [
+        "课程",
+        "统计",
+        "数据分析"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "crossref",
+      "category": "tools",
+      "name": "Crossref",
+      "url": "https://www.crossref.org/",
+      "description": "学术出版元数据登记机构，提供 DOI 元数据查询与引用链接服务，可用于核验文献出处。",
+      "tags": [
+        "DOI",
+        "元数据",
+        "引用"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "datawrapper",
+      "category": "tools",
+      "name": "Datawrapper",
+      "url": "https://www.datawrapper.de/",
+      "description": "在线图表工具，可从表格数据生成折线图、柱状图与地图等可嵌入的交互图表。",
+      "tags": [
+        "可视化",
+        "图表"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "exa-mcp",
+      "category": "mcp",
+      "name": "Exa MCP",
+      "url": "https://github.com/exa-labs/exa-mcp-server",
+      "description": "Exa 的联网搜索 MCP 服务，提供网页检索、网页抓取与学术论文搜索等工具，使用前需要 Exa API 密钥。",
+      "tags": [
+        "联网搜索",
+        "网页抓取",
+        "论文检索"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "jasp",
+      "category": "tools",
+      "name": "JASP",
+      "url": "https://jasp-stats.org/",
+      "description": "开源统计软件，提供传统统计与贝叶斯统计的图形界面，适合教学与常规分析。",
+      "tags": [
+        "统计分析",
+        "贝叶斯",
+        "开源"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "letpub",
+      "category": "journals",
+      "name": "LetPub 期刊查询",
+      "url": "https://www.letpub.com.cn/",
+      "description": "期刊信息查询工具，可查 SCI 期刊的影响因子、分区与审稿周期等投稿参考信息。",
+      "tags": [
+        "期刊查询",
+        "影响因子",
+        "投稿"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "mcp-reference-servers",
+      "category": "mcp",
+      "name": "MCP 官方参考服务器",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "description": "Model Context Protocol 官方参考服务器集合，包含文件系统、Git、网页抓取等通用服务，可作为搭建自定义 MCP 服务的起点。",
+      "tags": [
+        "MCP",
+        "参考实现",
+        "服务端"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "mit-ocw",
+      "category": "learning",
+      "name": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/",
+      "description": "麻省理工学院公开课资料库，免费提供课程讲义、作业与考试材料，覆盖统计、计量经济学与实验设计等课程。",
+      "tags": [
+        "公开课",
+        "课程资料",
+        "统计"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "mendeley",
+      "category": "tools",
+      "name": "Mendeley",
+      "url": "https://www.mendeley.com/",
+      "description": "Elsevier 旗下的文献管理与阅读工具，提供云端文献库、PDF 标注与 Word 引用插件。",
+      "tags": [
+        "文献管理",
+        "PDF 标注",
+        "引用"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "nature",
+      "category": "journals",
+      "name": "Nature",
+      "url": "https://www.nature.com/",
+      "description": "Nature 系列期刊官网，可检索论文、查看期刊范围与投稿指南。",
+      "tags": [
+        "期刊",
+        "投稿",
+        "自然科学"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "neurips",
+      "category": "journals",
+      "name": "NeurIPS",
+      "url": "https://neurips.cc/",
+      "description": "神经信息处理系统大会官网，提供征稿信息、日程与历年论文链接。",
+      "tags": [
+        "机器学习",
+        "会议",
+        "投稿"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "noteexpress",
+      "category": "tools",
+      "name": "NoteExpress",
+      "url": "https://www.inoteexpress.com/",
+      "description": "中文文献管理软件，支持知网、万方等中文数据库题录导入，可在 Word 中插入引用并生成参考文献列表。",
+      "tags": [
+        "文献管理",
+        "中文文献",
+        "引用"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "orcid",
+      "category": "tools",
+      "name": "ORCID",
+      "url": "https://orcid.org/",
+      "description": "研究者唯一身份标识系统，用于关联论文、基金与机构信息，投稿和项目申请中常被要求填写。",
+      "tags": [
+        "学者身份",
+        "学术档案"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "osf",
+      "category": "tools",
+      "name": "OSF",
+      "url": "https://osf.io/",
+      "description": "开放科学框架，提供研究项目预注册、材料与数据共享以及预印本托管。",
+      "tags": [
+        "开放科学",
+        "预注册",
+        "数据共享"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "open-textbook-library",
+      "category": "learning",
+      "name": "Open Textbook Library",
+      "url": "https://open.umn.edu/opentextbooks",
+      "description": "明尼苏达大学维护的开放教材目录，可按学科检索研究方法、统计与学术写作类的免费教材。",
+      "tags": [
+        "开放教材",
+        "教材",
+        "统计"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "openalex",
+      "category": "tools",
+      "name": "OpenAlex",
+      "url": "https://openalex.org/",
+      "description": "开放的学术知识图谱，提供论文、作者、机构与引用关系的检索界面与免密钥 API。",
+      "tags": [
+        "开放数据",
+        "文献检索",
+        "API"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "overleaf",
+      "category": "tools",
+      "name": "Overleaf",
+      "url": "https://www.overleaf.com/",
+      "description": "在线 LaTeX 编辑器，内置期刊与学位论文模板，支持多人实时协作与版本历史。",
+      "tags": [
+        "LaTeX",
+        "排版",
+        "协作"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "paper-search-mcp",
+      "category": "mcp",
+      "name": "Paper Search MCP",
+      "url": "https://github.com/openags/paper-search-mcp",
+      "description": "跨 arXiv、PubMed、bioRxiv 等来源检索与下载论文的 MCP 服务，同时提供命令行与技能形态。",
+      "tags": [
+        "论文检索",
+        "多来源",
+        "全文下载"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "pubmed",
+      "category": "tools",
+      "name": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "description": "美国国立医学图书馆的生物医学文献数据库，收录 MEDLINE 等数据库的题录与摘要，可链接到部分全文。",
+      "tags": [
+        "文献检索",
+        "生物医学",
+        "摘要"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "pubmed-mcp",
+      "category": "mcp",
+      "name": "PubMed MCP",
+      "url": "https://github.com/JackKuo666/PubMed-MCP-Server",
+      "description": "让 AI 助手通过 MCP 检索、读取与分析 PubMed 文献的服务端实现。",
+      "tags": [
+        "文献检索",
+        "生物医学",
+        "PubMed"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "purdue-owl",
+      "category": "learning",
+      "name": "Purdue OWL",
+      "url": "https://owl.purdue.edu/",
+      "description": "普渡大学在线写作实验室，提供学术写作指南以及 APA、MLA、Chicago 等引用格式的规范说明与示例。",
+      "tags": [
+        "学术写作",
+        "引用格式",
+        "英文写作"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "r-project",
+      "category": "tools",
+      "name": "R",
+      "url": "https://www.r-project.org/",
+      "description": "R 语言官方网站，提供统计计算与绘图环境的下载、文档与 CRAN 镜像入口。",
+      "tags": [
+        "统计计算",
+        "编程",
+        "可视化"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "research-methods-kb",
+      "category": "learning",
+      "name": "Research Methods Knowledge Base",
+      "url": "https://conjointly.com/kb/",
+      "description": "在线研究方法教材，系统讲解抽样、测量、实验设计以及定量与定性分析的常用方法。",
+      "tags": [
+        "研究方法",
+        "实验设计",
+        "教材"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "research-rabbit",
+      "category": "tools",
+      "name": "ResearchRabbit",
+      "url": "https://www.researchrabbit.ai/",
+      "description": "文献发现工具，从种子论文生成引用网络与推荐，支持建立文献集合并导出题录。",
+      "tags": [
+        "文献发现",
+        "推荐",
+        "引用图谱"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "sciengine",
+      "category": "institutions",
+      "name": "SciEngine",
+      "url": "https://www.sciengine.com/",
+      "description": "中国科技出版传媒旗下的科技期刊平台，可检索和阅读中国科技期刊的论文全文。",
+      "tags": [
+        "期刊平台",
+        "科技期刊",
+        "全文"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "science",
+      "category": "journals",
+      "name": "Science",
+      "url": "https://www.science.org/",
+      "description": "美国科学促进会出版的 Science 系列期刊平台，提供论文检索与投稿信息。",
+      "tags": [
+        "期刊",
+        "投稿",
+        "综合"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "scientific-agent-skills",
+      "category": "skills",
+      "name": "Scientific Agent Skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "description": "面向科研场景的 Agent 技能库，覆盖生物、化学、医学等领域的分析技能与科学数据库接入。",
+      "tags": [
+        "Agent Skill",
+        "科研",
+        "数据库"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "semantic-scholar",
+      "category": "tools",
+      "name": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/",
+      "description": "由艾伦人工智能研究所运营的学术搜索服务，提供论文摘要、引用上下文与相关文献推荐。",
+      "tags": [
+        "文献检索",
+        "引用关系",
+        "推荐"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "semantic-scholar-mcp",
+      "category": "mcp",
+      "name": "Semantic Scholar MCP",
+      "url": "https://github.com/zongmin-yu/semantic-scholar-fastmcp-mcp-server",
+      "description": "基于 FastMCP 封装 Semantic Scholar API 的 MCP 服务，可查询论文、作者与引用网络。",
+      "tags": [
+        "文献检索",
+        "引用网络",
+        "API"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "statquest",
+      "category": "learning",
+      "name": "StatQuest",
+      "url": "https://statquest.org/",
+      "description": "用图解视频讲解统计与机器学习概念的学习站点，配套讲义与代码，适合入门和复习。",
+      "tags": [
+        "统计",
+        "视频",
+        "机器学习"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "superpowers",
+      "category": "skills",
+      "name": "Superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "面向编码 Agent 的技能框架与开发方法论集合，覆盖头脑风暴、计划、调试与测试驱动等流程。",
+      "tags": [
+        "Agent Skill",
+        "开发方法论",
+        "工作流"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "thecvf",
+      "category": "journals",
+      "name": "The Computer Vision Foundation",
+      "url": "https://www.thecvf.com/",
+      "description": "计算机视觉基金会官网，汇总 CVPR、ICCV、WACV 等会议的征稿信息与论文开放获取入口。",
+      "tags": [
+        "计算机视觉",
+        "会议",
+        "论文"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "zotero",
+      "category": "tools",
+      "name": "Zotero",
+      "url": "https://www.zotero.org/",
+      "description": "开源文献管理工具，可通过浏览器插件保存网页文献、管理 PDF 附件，并配合 Word、LibreOffice 插件生成引用。",
+      "tags": [
+        "文献管理",
+        "引用",
+        "开源"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "zotero-mcp",
+      "category": "mcp",
+      "name": "Zotero MCP",
+      "url": "https://github.com/54yyyu/zotero-mcp",
+      "description": "把本地 Zotero 文献库接入 AI 助手的 MCP 服务，可检索文献、生成摘要与分析引用。",
+      "tags": [
+        "文献管理",
+        "Zotero",
+        "引用"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "arxiv",
+      "category": "tools",
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "description": "康奈尔大学运营的预印本平台，收录数学、物理、计算机科学与统计学等学科的论文全文。",
+      "tags": [
+        "预印本",
+        "全文下载",
+        "论文"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "arxiv-mcp",
+      "category": "mcp",
+      "name": "arXiv MCP",
+      "url": "https://github.com/blazickjp/arxiv-mcp-server",
+      "description": "本地运行的 arXiv MCP 服务，支持论文检索与下载、按章节读取原始 LaTeX、导出 BibTeX 以及按主题跟踪新论文。",
+      "tags": [
+        "论文检索",
+        "预印本",
+        "本地服务"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "edx",
+      "category": "learning",
+      "name": "edX",
+      "url": "https://www.edx.org/",
+      "description": "由 MIT 与哈佛创办的在线课程平台，提供高校课程与专业证书项目，覆盖数据科学、统计与社会科学方法。",
+      "tags": [
+        "课程",
+        "高校",
+        "在线教育"
+      ],
+      "icon": ""
+    },
     {
       "id": "empirical-research-pipeline",
       "category": "skills",
@@ -93,6 +622,45 @@
       "icon": ""
     },
     {
+      "id": "jamovi",
+      "category": "tools",
+      "name": "jamovi",
+      "url": "https://www.jamovi.org/",
+      "description": "开源统计分析软件，界面接近 SPSS，支持描述统计、方差分析与回归，可安装 R 扩展模块。",
+      "tags": [
+        "统计分析",
+        "开源",
+        "软件"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "mattpocock-skills",
+      "category": "skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "工程与生产力类技能集合，grill-me 与 grill-with-docs 即出自该仓库，可直接放入 Agent 的技能目录使用。",
+      "tags": [
+        "Agent Skill",
+        "工程实践",
+        "需求澄清"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "wanfang",
+      "category": "tools",
+      "name": "万方数据",
+      "url": "https://www.wanfangdata.com.cn/",
+      "description": "万方数据知识服务平台，收录中文期刊、学位论文、会议论文与科技报告；全文下载通常需要机构订阅。",
+      "tags": [
+        "文献检索",
+        "学位论文",
+        "期刊论文"
+      ],
+      "icon": ""
+    },
+    {
       "id": "eshukan",
       "category": "journals",
       "name": "万维书刊网",
@@ -101,6 +669,44 @@
       "tags": [
         "期刊",
         "投稿"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "nlc",
+      "category": "institutions",
+      "name": "中国国家图书馆",
+      "url": "https://www.nlc.cn/",
+      "description": "国家图书馆官网，提供馆藏检索、数字资源访问与文献传递等服务。",
+      "tags": [
+        "图书馆",
+        "馆藏",
+        "文献服务"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "icourse163",
+      "category": "learning",
+      "name": "中国大学MOOC",
+      "url": "https://www.icourse163.org/",
+      "description": "由爱课程网与网易共建的中文慕课平台，提供高校课程以及研究方法、统计类公开课；多数课程可免费旁听，认证证书另行收费。",
+      "tags": [
+        "课程",
+        "慕课",
+        "研究方法"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "cae",
+      "category": "institutions",
+      "name": "中国工程院",
+      "url": "https://www.cae.cn/",
+      "description": "中国工程科学技术界的荣誉性与咨询性学术机构，官网发布院士信息与咨询研究成果。",
+      "tags": [
+        "研究机构",
+        "工程科技"
       ],
       "icon": ""
     },
@@ -118,6 +724,107 @@
       "icon": ""
     },
     {
+      "id": "cssn",
+      "category": "journals",
+      "name": "中国社会科学网",
+      "url": "https://www.cssn.cn/",
+      "description": "中国社会科学院主办的学术资讯平台，发布社会科学研究成果、学术会议与期刊动态。",
+      "tags": [
+        "社会科学",
+        "学术资讯",
+        "期刊"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "cass",
+      "category": "institutions",
+      "name": "中国社会科学院",
+      "url": "https://www.cass.cn/",
+      "description": "国家级哲学社会科学综合研究机构，官网发布研究所设置、科研成果与学术活动。",
+      "tags": [
+        "研究机构",
+        "社会科学"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "cast",
+      "category": "institutions",
+      "name": "中国科学技术协会",
+      "url": "https://www.cast.org.cn/",
+      "description": "中国科协官网，发布学会动态、学术会议与科普资源信息。",
+      "tags": [
+        "科协",
+        "学会",
+        "学术交流"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "cas",
+      "category": "institutions",
+      "name": "中国科学院",
+      "url": "https://www.cas.cn/",
+      "description": "中国自然科学最高学术机构，官网发布院属机构、科研进展与人才招聘信息。",
+      "tags": [
+        "研究机构",
+        "自然科学"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "ucas",
+      "category": "institutions",
+      "name": "中国科学院大学",
+      "url": "https://www.ucas.ac.cn/",
+      "description": "以科教融合为特色的研究型大学，官网提供招生、培养与科研信息。",
+      "tags": [
+        "高校",
+        "研究生教育"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "cnki-econ-data",
+      "category": "tools",
+      "name": "中国经济社会大数据研究平台",
+      "url": "https://data.cnki.net/",
+      "description": "中国知网的经济社会统计数据平台，可检索统计年鉴、地区数据与行业数据，部分内容需要机构订阅。",
+      "tags": [
+        "统计数据",
+        "年鉴",
+        "数据查询"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "ccf",
+      "category": "journals",
+      "name": "中国计算机学会",
+      "url": "https://www.ccf.org.cn/",
+      "description": "中国计算机学会官网，发布 CCF 推荐国际学术会议和期刊目录以及学术活动信息。",
+      "tags": [
+        "计算机",
+        "会议目录",
+        "期刊目录"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "nopss",
+      "category": "institutions",
+      "name": "全国哲学社会科学工作办公室",
+      "url": "https://www.nopss.gov.cn/",
+      "description": "国家社会科学基金的管理机构，发布申报公告、立项名单与结项信息。",
+      "tags": [
+        "基金",
+        "项目申请",
+        "社会科学"
+      ],
+      "icon": ""
+    },
+    {
       "id": "pkulaw-mcp",
       "category": "mcp",
       "name": "北大法宝 MCP",
@@ -126,6 +833,186 @@
       "tags": [
         "法律检索",
         "法规查询"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "cssrac",
+      "category": "journals",
+      "name": "南京大学中国社会科学研究评价中心",
+      "url": "https://cssrac.nju.edu.cn/",
+      "description": "负责 CSSCI 来源期刊遴选与发布的机构官网，可查询 CSSCI 来源期刊目录与相关说明。",
+      "tags": [
+        "CSSCI",
+        "期刊目录",
+        "评价"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "khanacademy-zh",
+      "category": "learning",
+      "name": "可汗学院（中文）",
+      "url": "https://zh.khanacademy.org/",
+      "description": "可汗学院中文界面，提供数学、统计与科学等学科的免费视频课程与练习，适合补齐基础。",
+      "tags": [
+        "课程",
+        "数学",
+        "统计"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "ncpssd",
+      "category": "tools",
+      "name": "国家哲学社会科学文献中心",
+      "url": "https://www.ncpssd.org/",
+      "description": "由中国社会科学院牵头建设的哲学社会科学文献平台，提供期刊论文、古籍等资源的检索与在线阅读。",
+      "tags": [
+        "文献检索",
+        "社会科学",
+        "全文"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "data-stats",
+      "category": "tools",
+      "name": "国家数据",
+      "url": "https://data.stats.gov.cn/",
+      "description": "国家统计局的统计数据查询平台，提供年度、季度与月度数据以及统计年鉴的检索与导出。",
+      "tags": [
+        "统计数据",
+        "年鉴",
+        "数据查询"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "nsfc",
+      "category": "institutions",
+      "name": "国家自然科学基金委员会",
+      "url": "https://www.nsfc.gov.cn/",
+      "description": "国家自然科学基金的管理机构，发布项目指南、申请通知与资助结果。",
+      "tags": [
+        "基金",
+        "项目申请",
+        "自然科学"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "smartedu-higher",
+      "category": "learning",
+      "name": "国家高等教育智慧教育平台",
+      "url": "https://higher.smartedu.cn/",
+      "description": "教育部指导建设的高等教育课程与教材资源共享平台，可检索高校课程视频与教学资源，注册后免费使用。",
+      "tags": [
+        "课程",
+        "教育资源",
+        "教材"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "xuetangx",
+      "category": "learning",
+      "name": "学堂在线",
+      "url": "https://www.xuetangx.com/",
+      "description": "清华大学发起的中文慕课平台，汇集国内外高校课程，覆盖计算机、经管与人文社科等学科，部分课程提供认证证书。",
+      "tags": [
+        "课程",
+        "慕课",
+        "高校"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "muchong",
+      "category": "journals",
+      "name": "小木虫",
+      "url": "https://muchong.com/",
+      "description": "学术科研互动社区，设有论文投稿、期刊点评与基金申请等讨论板块。",
+      "tags": [
+        "投稿经验",
+        "学术社区",
+        "基金"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "icourses",
+      "category": "learning",
+      "name": "爱课程",
+      "url": "https://www.icourses.cn/",
+      "description": "高等教育出版社运营的课程资源共享平台，提供视频公开课、资源共享课与慕课入口，可作为中国大学MOOC之外的补充。",
+      "tags": [
+        "课程",
+        "公开课",
+        "视频"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "baidu-xueshu",
+      "category": "tools",
+      "name": "百度学术",
+      "url": "https://xueshu.baidu.com/",
+      "description": "百度学术搜索，聚合中外文文献题录并提供被引、期刊与学者入口，可作为多来源检索的起点。",
+      "tags": [
+        "文献检索",
+        "聚合搜索"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "open163",
+      "category": "learning",
+      "name": "网易公开课",
+      "url": "https://open.163.com/",
+      "description": "网易运营的公开课与演讲视频平台，收录国内外高校课程与 TED 演讲，多数视频配中文字幕。",
+      "tags": [
+        "公开课",
+        "视频",
+        "通识"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "iflyrec",
+      "category": "tools",
+      "name": "讯飞听见",
+      "url": "https://www.iflyrec.com/",
+      "description": "语音转文字服务，支持上传录音或视频生成文字稿并导出，可用于访谈与会议记录整理。",
+      "tags": [
+        "语音转写",
+        "访谈",
+        "转录"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "google-scholar",
+      "category": "tools",
+      "name": "谷歌学术",
+      "url": "https://scholar.google.com/",
+      "description": "谷歌的学术搜索引擎，可跨出版商检索论文题录、查看被引次数与相关文献；在中国大陆访问通常需要网络代理。",
+      "tags": [
+        "文献检索",
+        "引用"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "wjx",
+      "category": "tools",
+      "name": "问卷星",
+      "url": "https://www.wjx.cn/",
+      "description": "在线问卷与调查平台，支持问卷设计、数据收集、交叉统计与结果导出。",
+      "tags": [
+        "问卷",
+        "数据收集",
+        "调查"
       ],
       "icon": ""
     }

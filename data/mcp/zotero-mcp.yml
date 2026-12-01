@@ -1,0 +1,7 @@
+name: Zotero MCP
+url: https://github.com/54yyyu/zotero-mcp
+description: 把本地 Zotero 文献库接入 AI 助手的 MCP 服务，可检索文献、生成摘要与分析引用。
+tags:
+  - 文献管理
+  - Zotero
+  - 引用

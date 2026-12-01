@@ -1,0 +1,7 @@
+name: 国家数据
+url: https://data.stats.gov.cn/
+description: 国家统计局的统计数据查询平台，提供年度、季度与月度数据以及统计年鉴的检索与导出。
+tags:
+  - 统计数据
+  - 年鉴
+  - 数据查询

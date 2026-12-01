@@ -1,0 +1,7 @@
+name: MCP 官方参考服务器
+url: https://github.com/modelcontextprotocol/servers
+description: Model Context Protocol 官方参考服务器集合，包含文件系统、Git、网页抓取等通用服务，可作为搭建自定义 MCP 服务的起点。
+tags:
+  - MCP
+  - 参考实现
+  - 服务端

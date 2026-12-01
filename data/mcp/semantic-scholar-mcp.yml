@@ -1,0 +1,7 @@
+name: Semantic Scholar MCP
+url: https://github.com/zongmin-yu/semantic-scholar-fastmcp-mcp-server
+description: 基于 FastMCP 封装 Semantic Scholar API 的 MCP 服务，可查询论文、作者与引用网络。
+tags:
+  - 文献检索
+  - 引用网络
+  - API

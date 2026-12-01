@@ -1,0 +1,7 @@
+name: OpenAlex
+url: https://openalex.org/
+description: 开放的学术知识图谱，提供论文、作者、机构与引用关系的检索界面与免密钥 API。
+tags:
+  - 开放数据
+  - 文献检索
+  - API

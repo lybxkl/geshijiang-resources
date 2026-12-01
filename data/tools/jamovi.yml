@@ -1,0 +1,7 @@
+name: jamovi
+url: https://www.jamovi.org/
+description: 开源统计分析软件，界面接近 SPSS，支持描述统计、方差分析与回归，可安装 R 扩展模块。
+tags:
+  - 统计分析
+  - 开源
+  - 软件

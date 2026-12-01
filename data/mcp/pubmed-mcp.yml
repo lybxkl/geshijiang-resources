@@ -1,0 +1,7 @@
+name: PubMed MCP
+url: https://github.com/JackKuo666/PubMed-MCP-Server
+description: 让 AI 助手通过 MCP 检索、读取与分析 PubMed 文献的服务端实现。
+tags:
+  - 文献检索
+  - 生物医学
+  - PubMed

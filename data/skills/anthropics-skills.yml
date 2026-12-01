@@ -1,0 +1,7 @@
+name: Anthropic Skills 示例库
+url: https://github.com/anthropics/skills
+description: Anthropic 官方的 Agent Skills 公开仓库，包含 docx、pdf、pptx、xlsx 等文档处理技能与编写规范，可作为自定义技能的参考。
+tags:
+  - Agent Skill
+  - 文档处理
+  - 示例

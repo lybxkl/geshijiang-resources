@@ -1,0 +1,7 @@
+name: PubMed
+url: https://pubmed.ncbi.nlm.nih.gov/
+description: 美国国立医学图书馆的生物医学文献数据库，收录 MEDLINE 等数据库的题录与摘要，可链接到部分全文。
+tags:
+  - 文献检索
+  - 生物医学
+  - 摘要

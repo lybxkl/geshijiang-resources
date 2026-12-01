@@ -1,0 +1,7 @@
+name: Crossref
+url: https://www.crossref.org/
+description: 学术出版元数据登记机构，提供 DOI 元数据查询与引用链接服务，可用于核验文献出处。
+tags:
+  - DOI
+  - 元数据
+  - 引用

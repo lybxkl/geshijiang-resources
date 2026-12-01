@@ -1,0 +1,7 @@
+name: Exa MCP
+url: https://github.com/exa-labs/exa-mcp-server
+description: Exa 的联网搜索 MCP 服务，提供网页检索、网页抓取与学术论文搜索等工具，使用前需要 Exa API 密钥。
+tags:
+  - 联网搜索
+  - 网页抓取
+  - 论文检索

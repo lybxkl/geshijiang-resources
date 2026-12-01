@@ -1,0 +1,7 @@
+name: mattpocock/skills
+url: https://github.com/mattpocock/skills
+description: 工程与生产力类技能集合，grill-me 与 grill-with-docs 即出自该仓库，可直接放入 Agent 的技能目录使用。
+tags:
+  - Agent Skill
+  - 工程实践
+  - 需求澄清

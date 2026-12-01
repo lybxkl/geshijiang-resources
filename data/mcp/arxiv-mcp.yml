@@ -1,0 +1,7 @@
+name: arXiv MCP
+url: https://github.com/blazickjp/arxiv-mcp-server
+description: 本地运行的 arXiv MCP 服务，支持论文检索与下载、按章节读取原始 LaTeX、导出 BibTeX 以及按主题跟踪新论文。
+tags:
+  - 论文检索
+  - 预印本
+  - 本地服务

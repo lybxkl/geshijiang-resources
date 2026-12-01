@@ -1,0 +1,7 @@
+name: Paper Search MCP
+url: https://github.com/openags/paper-search-mcp
+description: 跨 arXiv、PubMed、bioRxiv 等来源检索与下载论文的 MCP 服务，同时提供命令行与技能形态。
+tags:
+  - 论文检索
+  - 多来源
+  - 全文下载

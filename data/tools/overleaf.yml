@@ -1,0 +1,7 @@
+name: Overleaf
+url: https://www.overleaf.com/
+description: 在线 LaTeX 编辑器，内置期刊与学位论文模板，支持多人实时协作与版本历史。
+tags:
+  - LaTeX
+  - 排版
+  - 协作
